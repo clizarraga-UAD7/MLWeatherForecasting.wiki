@@ -4,6 +4,29 @@
 
 ***
 
+| Week | Activity | Comments |
+| :--: | :-- | :-- |
+| Feb 10 | Summary of the GraphCast Model (Chap II)|     |
+|        | Build a glossary of terms in the _Appendix_ |    |
+| Feb 17 |     |     |
+| Feb 24 |     |     |
+| Mar 3 |     |     |
+| Mar 10 | _Spring Break_   |     |
+| Mar 17 |     |      |
+| Mar 24 |     |     |
+| Mar 31 |     |     |
+| Apr 7 |     |     |
+| Apr 14 | _Draft_ |     |
+| Apr 21 | _**Final Draft**_   |     |
+
+
+***
+
+[**Google Doc**](https://docs.google.com/document/d/1nfltrOgzpS0IfO_iYYnC18fgENCnqGas4GEzWLscLS8/edit?usp=sharing)
+
+***
+
+
 ### ML Weather Forecast Models
 
 * :pushpin: [GraphCast: AI model for faster and more accurate global weather forecasting](https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/). GraphCast is a new AI tool that predicts weather up to 10 days ahead, doing it faster and more accurately than the best current system.
