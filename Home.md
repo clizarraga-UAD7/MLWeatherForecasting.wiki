@@ -6,12 +6,12 @@
 
 ### ML Weather Forecast Models
 
-* [GraphCast: AI model for faster and more accurate global weather forecasting](https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/). GraphCast is a new AI tool that predicts weather up to 10 days ahead, doing it faster and more accurately than the best current system.
+* :pushpin: [GraphCast: AI model for faster and more accurate global weather forecasting](https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/). GraphCast is a new AI tool that predicts weather up to 10 days ahead, doing it faster and more accurately than the best current system.
 
 
 ### Articles
 
-1. [GraphCast: Learning skillful medium-range global weather forecasting](https://www.science.org/stoken/author-tokens/ST-1550/full). Lam, R., Sanchez-Gonzalez, A., Willson, M., Wirnsberger, P., Fortunato, M., Alet, F., ... & Battaglia, P. (2023). Learning skillful medium-range global weather forecasting. Science, 382(6677), 1416-1421.
+1. :pushpin: [GraphCast: Learning skillful medium-range global weather forecasting](https://www.science.org/stoken/author-tokens/ST-1550/full). Lam, R., Sanchez-Gonzalez, A., Willson, M., Wirnsberger, P., Fortunato, M., Alet, F., ... & Battaglia, P. (2023). Learning skillful medium-range global weather forecasting. Science, 382(6677), 1416-1421.
 2. [FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators](https://arxiv.org/abs/2202.11214). [arXiv:2202.11214v1](https://arxiv.org/abs/2202.11214v1) [physics.ao-ph] https://doi.org/10.48550/arXiv.2202.11214. 
 3. [Probabilistic weather forecasting with machine learning](https://www.nature.com/articles/s41586-024-08252-9). Price, I., Sanchez-Gonzalez, A., Alet, F. et al. Probabilistic weather forecasting with machine learning. Nature 637, 84–90 (2025). https://doi.org/10.1038/s41586-024-08252-9.
 4. [Neural general circulation models for weather and climate](https://www.nature.com/articles/s41586-024-07744-y). Kochkov, D., Yuval, J., Langmore, I. et al. Neural general circulation models for weather and climate. Nature 632, 1060–1066 (2024). https://doi.org/10.1038/s41586-024-07744-y
