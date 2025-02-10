@@ -1,0 +1,34 @@
+## Reading Materials for ML Weather Forecasting project!
+
+<img src="https://lh3.googleusercontent.com/xJi_k_ZjLpJNgfrcWGxSDtxtv_ZA17qvsYzqkl55jWM4sTLBLfO1XVKIBoMqnTk-1fSnxs58KssQuSJLhVXrFeS8FSz0RJ2bnITszAi67T5jDW4ttQ=w1072-h603-n-nu-rw" width=900>
+
+***
+
+### ML Weather Forecast Models
+
+* [GraphCast: AI model for faster and more accurate global weather forecasting](https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/). GraphCast is a new AI tool that predicts weather up to 10 days ahead, doing it faster and more accurately than the best current system.
+
+
+### Articles
+
+1. [GraphCast: Learning skillful medium-range global weather forecasting](https://www.science.org/stoken/author-tokens/ST-1550/full). Lam, R., Sanchez-Gonzalez, A., Willson, M., Wirnsberger, P., Fortunato, M., Alet, F., ... & Battaglia, P. (2023). Learning skillful medium-range global weather forecasting. Science, 382(6677), 1416-1421.
+2. [FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators](https://arxiv.org/abs/2202.11214). [arXiv:2202.11214v1](https://arxiv.org/abs/2202.11214v1) [physics.ao-ph] https://doi.org/10.48550/arXiv.2202.11214. 
+3. [Probabilistic weather forecasting with machine learning](https://www.nature.com/articles/s41586-024-08252-9). Price, I., Sanchez-Gonzalez, A., Alet, F. et al. Probabilistic weather forecasting with machine learning. Nature 637, 84–90 (2025). https://doi.org/10.1038/s41586-024-08252-9.
+4. [Neural general circulation models for weather and climate](https://www.nature.com/articles/s41586-024-07744-y). Kochkov, D., Yuval, J., Langmore, I. et al. Neural general circulation models for weather and climate. Nature 632, 1060–1066 (2024). https://doi.org/10.1038/s41586-024-07744-y
+5. [On Some Limitations of Current Machine Learning Weather Prediction Models](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023GL107377). Bonavita, M. (2024). On some limitations of current machine learning weather prediction models. Geophysical Research Letters, 51(12), e2023GL107377.
+6. [The Rise of Data-Driven Weather Forecasting: A First Statistical Assessment of Machine Learning–Based Weather Forecasts in an Operational-Like Context](https://journals.ametsoc.org/view/journals/bams/105/6/BAMS-D-23-0162.1.xml). Ben Bouallègue, Z., Clare, M. C., Magnusson, L., Gascon, E., Maier-Gerber, M., Janoušek, M., ... & Pappenberger, F. (2024). The Rise of Data-Driven Weather Forecasting: A First Statistical Assessment of Machine Learning–Based Weather Forecasts in an Operational-Like Context. Bulletin of the American Meteorological Society, 105(6), E864-E883.
+
+
+### Papers with Code
+* [GraphCast: Learning skillful medium-range global weather forecasting](https://paperswithcode.com/paper/graphcast-learning-skillful-medium-range)
+* [FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators](https://paperswithcode.com/paper/fourcastnet-a-global-data-driven-high)
+
+***
+
+Created 02-09-2025 (C. Lizárraga)
+
+Updated 02-09-2025 (C. Lizárraga)
+
+University of Arizona. Data Science Institute, 2025.
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
