@@ -30,6 +30,8 @@
 ### ML Weather Forecast Models
 
 * :pushpin: [GraphCast: AI model for faster and more accurate global weather forecasting](https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/). GraphCast is a new AI tool that predicts weather up to 10 days ahead, doing it faster and more accurately than the best current system.
+* [The rise of machine learning in weather forecasting](https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting). ECMWF is the European Centre for Medium-Range Weather Forecasts.
+* [Machine learning in numerical weather prediction](https://annualreport.ecmwf.int/en/annual-report-2022/machine-learning-numerical-weather-prediction). ECMWF is the European Centre for Medium-Range Weather Forecasts.
 
 
 ### Articles
